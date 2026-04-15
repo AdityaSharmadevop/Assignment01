@@ -1,0 +1,14 @@
+{
+  "name": "assignment01",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "sh -c 'http-server ./client -p 3000 -c-1 || http-server ./client -p 3001 -c-1'",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "http-server": "^14.1.1"
+  }
+}
